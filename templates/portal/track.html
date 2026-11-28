@@ -46,10 +46,9 @@
         {% for item in stage_cards %}
         <section class="stage-panel {% if not item.unlocked %}stage-locked{% endif %}">
             <header class="stage-header">
-                <div class="stage-number">{% if item.stage.number == 0 %}۰{% else %}{{ item.stage.number }}{% endif %}
-                </div>
+                <div class="stage-number">{{ forloop.counter }}</div>
                 <div class="stage-title">
-                    <span class="eyebrow">{% if item.stage.number == 0 %}مرحله صفرم{% else %}مرحله {{ item.stage.number }}{% endif %}</span>
+                    <span class="eyebrow">مرحله {{ forloop.counter }}</span>
                     <h2>{{ item.stage.title }}</h2>
                     <p>{{ item.stage.description }}</p>
                 </div>
